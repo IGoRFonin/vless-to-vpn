@@ -1,0 +1,27 @@
+{
+  "name": "vless-to-xray",
+  "version": "1.0.1",
+  "description": "Convert VLESS subscription URLs to Xray configuration",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "vless-to-xray": "index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "vless",
+    "xray",
+    "proxy",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT"
+}
